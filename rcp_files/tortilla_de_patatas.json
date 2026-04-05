@@ -1,0 +1,25 @@
+{
+  "name": "Tortilla De Patatas",
+  "duration": "45",
+  "difficulty": "3",
+  "category": " ",
+  "is_vegan": false,
+  "portions": "4",
+  "ingredients": [
+    [
+      "Huevos",
+      3,
+      "piezas"
+    ],
+    [
+      "Patata",
+      3,
+      "piezas"
+    ],
+    [
+      "Cebolla",
+      1,
+      "piezas"
+    ]
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Caldo de pollo",
+  "duration": "45",
+  "difficulty": "3",
+  "category": "Random",
+  "is_vegan": false,
+  "portions": "2",
+  "ingredients": [
+    [
+      "Calabacin",
+      2,
+      "piezas"
+    ],
+    [
+      "Ajo",
+      1,
+      "piezas"
+    ],
+    [
+      "Pollo",
+      200,
+      "gramos"
+    ]
+  ]
+}

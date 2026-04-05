@@ -1,0 +1,30 @@
+{
+  "name": "Pasta calabaza",
+  "duration": "30",
+  "difficulty": "3",
+  "category": "Random",
+  "is_vegan": false,
+  "portions": "2",
+  "ingredients": [
+    [
+      "Puerro",
+      "0.25",
+      "piezas"
+    ],
+    [
+      "Pasta Corta",
+      400,
+      "gramos"
+    ],
+    [
+      "Espinacas",
+      20,
+      "gramos"
+    ],
+    [
+      "Calabacin",
+      1,
+      "piezas"
+    ]
+  ]
+}

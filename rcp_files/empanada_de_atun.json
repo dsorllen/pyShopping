@@ -1,0 +1,25 @@
+{
+  "name": "Empanada de atun",
+  "duration": ">90",
+  "difficulty": "4",
+  "category": "Random",
+  "is_vegan": false,
+  "portions": "4",
+  "ingredients": [
+    [
+      "Atun",
+      500,
+      "gramos"
+    ],
+    [
+      "Calabacin",
+      3,
+      "piezas"
+    ],
+    [
+      "Cebolla",
+      1,
+      "piezas"
+    ]
+  ]
+}
